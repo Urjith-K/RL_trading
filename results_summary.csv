@@ -1,0 +1,5 @@
+Strategy,Final_Value_USD,Total_Return_Percent,Sharpe_Ratio,Max_Drawdown_Percent
+PPO,1080667.82,8.07,1.4803,-4.04
+A2C,1040442.01,4.04,0.5363,-12.01
+TD3/DDPG,1248345.51,24.83,2.4543,-5.80
+Buy & Hold,1106759.06,10.68,1.5944,-5.74
