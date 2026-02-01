@@ -205,8 +205,8 @@ Google Colab (recommended) or local Jupyter
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/stock-prediction-rl.git
-cd stock-prediction-rl
+git clone https://github.com/Urjith-K/RL_trading
+cd RL_trading
 
 # Install dependencies
 pip install -r requirements.txt
